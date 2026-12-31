@@ -25,6 +25,6 @@
     "eslint-config-tih": "*",
     "serve": "^13.0.2",
     "typescript": "^4.8.3",
-    "vite": "^2.9.9"
+    "vite": "^6.4.6"
   }
 }
